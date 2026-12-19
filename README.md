@@ -1,4 +1,4 @@
-# React Math Challenge 🧮
+# AddItUp 🧮
 
 An interactive addition game built using React.js.
 
@@ -19,7 +19,7 @@ An interactive addition game built using React.js.
 ## How to Run
 1. Clone this repository.
 2. Open the project folder.
-3. Open `index.html` in your browser.
+3. Open `addition.html` in your browser.
 
 ## Author
 Krishna Kumar Modak
